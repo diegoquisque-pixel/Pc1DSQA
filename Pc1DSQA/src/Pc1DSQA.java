@@ -8,6 +8,11 @@ public class Pc1DSQA {
         System.out.println("en crear");
         System.out.println("repositorio");
         System.out.println("usando git");
+        
+        //3 lineas de texto para el segundo commit 
+        System.out.println("por medio de");
+        System.out.println("la consola");
+        System.out.println("de gitbash");
     }
     
 }
